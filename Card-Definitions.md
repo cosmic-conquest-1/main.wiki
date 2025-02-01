@@ -2,11 +2,10 @@
 ## Value is the number itself
 
 # Power Cards
- 
+ Value 
+
 ## Sun Faction
 Yellow
-
-Value: 
 
 ## Earth Faction
 Green / Blue
